@@ -1,0 +1,9 @@
+.avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #eff6ff;
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.18);
+  flex-shrink: 0;
+}

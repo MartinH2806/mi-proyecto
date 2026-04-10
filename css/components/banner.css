@@ -1,0 +1,72 @@
+.banner {
+  min-height: 88vh;
+  display: flex;
+  align-items: center;
+  background-image:
+    linear-gradient(rgba(10, 18, 35, 0.55), rgba(10, 18, 35, 0.35)),
+    url("../../images/background.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 60px 0;
+}
+
+.banner .container {
+  max-width: 700px;
+  margin-left: 10%;
+}
+
+.banner .eyebrow {
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 14px;
+}
+
+.banner h1 {
+  font-size: 68px;
+  line-height: 1.05;
+  color: white;
+  margin-bottom: 18px;
+}
+
+.banner h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 32px;
+  max-width: 650px;
+}
+
+@media (max-width: 960px) {
+  .banner h1 {
+    font-size: 54px;
+  }
+}
+
+@media (max-width: 768px) {
+  .banner {
+    min-height: 75vh;
+  }
+
+  .banner .container {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .banner h1 {
+    font-size: 42px;
+  }
+
+  .banner h2 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 540px) {
+  .banner h1 {
+    font-size: 34px;
+  }
+
+  .banner h2 {
+    font-size: 16px;
+  }
+}
